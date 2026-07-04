@@ -112,7 +112,7 @@
     if (html != nil) {
     
         controller.printingItem = nil;
-        UIViewPrintFormatter *formatter = [[UIMarkupTextPrintFormatter alloc] initWithMarkupText:html];
+        UIMarkupTextPrintFormatter *formatter = [[UIMarkupTextPrintFormatter alloc] initWithMarkupText:html];
         
 		formatter.perPageContentInsets = UIEdgeInsetsMake(72, 72, 72, 72); // 1 inch margins
 		formatter.maximumContentWidth  = 450;

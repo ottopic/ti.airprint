@@ -2,7 +2,7 @@
 Pod::Spec.new do |s|
 
     s.name         = "ti.airprint"
-    s.version      = "1.4.0"
+    s.version      = "1.5.0"
     s.summary      = "Ti SDK Module for Airprint on iOS"
   
     s.description  = <<-DESC

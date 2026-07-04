@@ -1,5 +1,8 @@
 # Change Log
 <pre>
+v1.5.0	Build with 13.3.0.GA / Xcode 26 for iOS 26 support. Fixed incompatible
+		pointer type warning in print(). Bumped minsdk to 12.0.0.GA.
+
 v1.4.0	Build with 10.1.1.GA so module will run in the simulator on Apple Silicon. Updated
 		code to eliminate warnings. Removed outdated arguments.
 		
